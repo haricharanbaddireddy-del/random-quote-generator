@@ -1,94 +1,22 @@
-# Random Quote Generator ✨
+## 👨‍💻 Project Team
 
-A simple and interactive web application that generates random quotes with a clean user interface.  
-Built using HTML, CSS, and JavaScript.
+This project was developed by:
 
----
+### 🚀 Contributors
 
-## 🚀 Features
+- **Hari Charan Baddireddy**
+  - GitHub: haricharanbaddireddy-del
 
-- 🎯 Generate random motivational quotes
-- 🔄 New quote on button click
-- 🎨 Simple and responsive UI
-- ⚡ Fast and lightweight frontend project
+- **Manohar A**
 
----
-
-## 🛠️ Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript
+- **Abhinav Reddy**
 
 ---
 
-## 📂 Project Structure
+## 🤝 Collaboration
 
-```
-random-quote-generator/
-│
-├── index.html        # Main webpage
-├── style.css         # Styling file
-├── script.js         # Quote generation logic
-├── README.md         # Project documentation
-```
+This project was created as a team effort to practice:
 
----
-
-## 💡 How It Works
-
-1. User opens the webpage
-2. Clicks the generate button
-3. JavaScript selects a random quote
-4. Quote is displayed instantly
-
----
-
-## ▶️ How to Run Locally
-
-Clone the repository:
-
-```bash
-git clone https://github.com/haricharanbaddireddy-del/random-quote-generator.git
-```
-
-Open the project:
-
-```bash
-cd random-quote-generator
-```
-
-Run:
-
-```
-Open index.html in your browser
-```
-
----
-
-## 📸 Preview
-
-(Add project screenshot here)
-
----
-
-## 📚 Learning Outcomes
-
-Through this project I practiced:
-
-- DOM manipulation
-- JavaScript functions
-- Event handling
-- Git & GitHub workflow
-
----
-
-## 👨‍💻 Author
-
-**Hari Charan Baddireddy**
-
-GitHub: haricharanbaddireddy-del
-
----
-
-⭐ If you like this project, give it a star!
+- Frontend Development
+- JavaScript concepts
+- Git & GitHub collaboration workflow
